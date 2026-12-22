@@ -82,6 +82,16 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: 'Agentmark',
+    year: '2026',
+    tag: 'AI + DevTools',
+    description:
+      'Test and evaluation framework for voice and chat AI agents: simulated personas, tool-call correctness, latency and LLM-as-a-judge scoring, with a dashboard and JUnit output for CI. TypeScript and Node.js for the framework, Python for the dashboard running on Vercel.',
+    stack: ['TypeScript', 'Node.js', 'Python'],
+    live: 'https://agentmark-six.vercel.app',
+    repo: 'https://github.com/Shubh-Pawar007/agentmark',
+  },
+  {
     name: 'Shetkari Sahayak',
     year: '2026',
     tag: 'AI + GovTech',
